@@ -1,4 +1,3 @@
-Set-Content -Path "d:\projects\Bot List Web\.gitignore" -Value @"
 # ============================================================
 # Python Virtual Environment
 # ============================================================
@@ -17,7 +16,7 @@ pyvenv.cfg
 # Python cache & bytecode
 __pycache__/
 *.py[cod]
-*`$py.class
+*\.class
 *.pyo
 
 # Python build artifacts
@@ -102,7 +101,6 @@ produk/public/build/
 produk/public/css/
 produk/public/js/
 produk/public/mix-manifest.json
-produk/public/hot
 
 # Composer
 produk/composer.phar
@@ -141,4 +139,3 @@ Thumbs.db
 desktop.ini
 NEWS.txt
 LICENSE.txt
-"@
