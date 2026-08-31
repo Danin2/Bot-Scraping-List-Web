@@ -1,0 +1,144 @@
+Set-Content -Path "d:\projects\Bot List Web\.gitignore" -Value @"
+# ============================================================
+# Python Virtual Environment
+# ============================================================
+# Folder venv di root project
+DLLs/
+Doc/
+Lib/
+Scripts/
+include/
+libs/
+tcl/
+*.dll
+*.exe
+pyvenv.cfg
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*`$py.class
+*.pyo
+
+# Python build artifacts
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+
+# Distribution / packaging
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.eggs/
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ============================================================
+# Selenium / Scraping
+# ============================================================
+chromedriver.exe
+geckodriver.exe
+*.crdownload
+
+# ============================================================
+# Output & Data Files
+# ============================================================
+result.csv
+*.csv
+*.log
+data.txt
+
+# ============================================================
+# Environment Variables
+# ============================================================
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# ============================================================
+# Laravel / PHP (produk/)
+# ============================================================
+produk/vendor/
+produk/node_modules/
+produk/public/hot
+produk/public/storage
+produk/storage/*.key
+produk/storage/app/public/*
+!produk/storage/app/public/.gitkeep
+produk/storage/debugbar/
+produk/storage/logs/*
+!produk/storage/logs/.gitkeep
+produk/storage/framework/cache/*
+!produk/storage/framework/cache/.gitkeep
+produk/storage/framework/sessions/*
+!produk/storage/framework/sessions/.gitkeep
+produk/storage/framework/views/*
+!produk/storage/framework/views/.gitkeep
+produk/bootstrap/cache/*.php
+produk/.phpunit.result.cache
+produk/.env
+produk/.env.backup
+
+# Laravel Mix / Vite compiled assets
+produk/public/build/
+produk/public/css/
+produk/public/js/
+produk/public/mix-manifest.json
+produk/public/hot
+
+# Composer
+produk/composer.phar
+
+# ============================================================
+# Node.js
+# ============================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ============================================================
+# IDE & Editor
+# ============================================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# ============================================================
+# OS
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+NEWS.txt
+LICENSE.txt
+"@
